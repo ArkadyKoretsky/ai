@@ -1,0 +1,9 @@
+{
+  "name": "coach-web-e2e",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "coach-web-e2e/src",
+  "implicitDependencies": ["coach-web"],
+  "// targets": "to see all targets run: nx show project coach-web-e2e --web",
+  "targets": {}
+}
